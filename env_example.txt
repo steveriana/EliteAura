@@ -1,0 +1,33 @@
+# Copy this file to .env and fill in the values (never share .env).
+
+PAYMENTS_ENABLED=true
+
+# sandbox for testing, production only for real money
+DARAJA_ENV=sandbox
+
+# From https://developer.safaricom.co.ke  ->  My Apps  ->  your app
+DARAJA_CONSUMER_KEY=
+DARAJA_CONSUMER_SECRET=
+
+# Daraja sandbox test shortcode is 174379.
+# Copy the matching Passkey from  APIs -> M-Pesa Express -> Simulate.
+DARAJA_BUSINESS_SHORTCODE=174379
+DARAJA_PASSKEY=
+
+# Must be https. For testing without a tunnel any https address works,
+# because the "Check payment status" button asks Safaricom directly.
+# For automatic confirmation use your public URL (cloudflared/ngrok):
+DARAJA_CALLBACK_URL=https://example.com/payment/callback
+
+# ---- Optional ----
+# Session signing key. Required when DATABASE_URL is configured.
+# SECRET_KEY=
+# PORT=5000
+
+# Leave unset for local SQLite development. Set on EthioDeploy for PostgreSQL.
+# APP_ENV=production
+# DATABASE_URL=postgresql://user:password@host:5432/database
+
+# WhatsApp number for the Contact page. You can also set it later in the
+# staff dashboard (Super Admin -> Contact settings). Example: 254712345678
+# WHATSAPP_NUMBER=
